@@ -1,0 +1,94 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    font-size: 1.6rem;
+    font-family: sans-serif;
+}
+
+/*===Cabecera===*/
+
+.header{
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.header-logo{
+    margin: 3rem 0;
+}
+
+.header-logo h1{
+    text-transform: uppercase;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 4rem;
+    margin-left: 5rem;
+}
+
+.header-logo h2{
+    text-transform: uppercase;
+    font-size: 3rem;
+    margin-left: 5rem;
+}
+
+.navbar{
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    padding: 3rem 0;
+    background-color: black;
+   
+}
+
+.navbar a{
+    color: white;
+    text-transform: uppercase;
+    font-weight: 700;
+    transition: transform 0.3s ease, color 0.3s ease;
+    display: inline-block;
+}
+
+.navbar a:hover {
+    transform: scale(1.2); 
+    color: #007bff; 
+  }
+
+/*===Utilidades===*/
+
+.container{
+    max-width: 100rem;
+    padding: 1rem;
+    margin: 0 auto;
+}
+
+.container h2{
+    display: flex;
+    justify-content: center;
+}
+
+.containerCervezas{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(40rem, 1fr));
+    align-content: center;
+    width: 100%;
+    padding: 3rem 0;
+    gap: 0.6rem;
+    width: 3rem;
+}
+
+.containerCervezas select{
+    width: 30rem;
+    height: 3.2rem;
+    border-radius: 1rem;
+}
+
